@@ -2,7 +2,7 @@
 
 A .NET 8 Web API for moderating user-generated content using AI-powered moderation, with database logging, Swagger documentation, and a safe fallback mechanism for rate limits.
 
-This project is designed as a real-world backend service suitable for production and portfolio use.
+This project is designed to gain as a real-world backend service skills and experience .
 
  Features
 
